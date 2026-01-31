@@ -1,0 +1,256 @@
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family:sans-serif ;
+
+}
+nav{
+    width: 100%;
+    background-color:rgb(7, 7, 105) ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 100px;
+}
+.logo{
+    font-size: 45px;
+    color:white ;
+}
+ul{
+    width: 100%;
+    display: flex;
+    justify-content: end;
+    margin-left: 40px;
+    
+}
+ul li{
+    list-style: none;
+    padding: 0px 20px;  
+}
+ul.nav-link li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+ul li a:hover{
+    color:rgb(255, 187, 0);
+    transition:0.7s;
+}
+li a.active{
+    border: rgb(255, 187, 0) solid;
+    
+    border-radius: 5px;
+    padding:3px 6px;
+    text-decoration: yellow;
+}
+
+
+.button1:hover{
+    background-color:rgb(2, 2, 71);
+    color: white;
+    transition: 0.7s;
+}
+.button1{
+
+    font-size: 22px;
+    text-decoration: none;
+    padding: 8px 15px;
+    background-color: white;
+    color:rgb(7, 7, 105);
+    margin:5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.button2{
+     font-size: 22px;
+    text-decoration: none;
+    padding: 8px 15px;
+    background-color: white;
+    color:rgb(7, 7, 105);
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.button1:hover{
+    background-color:rgb(255, 187, 0);
+    color:rgb(2, 2, 71);
+    transition: 0.5s;
+}
+.button2:hover{
+    background-color:rgb(255, 187, 0);
+    color:rgb(2, 2, 71);
+    transition: 0.5s;
+}
+.description{
+    color: rgb(7, 7, 105);
+    text-align:center;
+    text-size-adjust: 20px;
+    font-weight: bold;
+    margin-top: 30px;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 15px;
+    font-family: sans-serif;
+    text-decoration:italic;
+    justify-content: space-around;
+}
+.contain{
+   
+   
+    width: 100%;
+    height: 100px;
+    margin-top: 50px;
+   
+}
+.homeimage1{
+    width: 50%;
+}
+.first{
+    display: flex;
+    
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 30px;
+    margin-top: 15px;
+}
+.homeimage1{
+    margin-bottom: 5px;
+    float:left;
+    margin-right:30px ;
+}
+.top{
+    color:rgb(7, 7, 105);
+}
+img .homeimage1{
+    margin-inline-start: 25px;
+    
+}
+.calltoaction{
+    
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 25px;
+    margin-top: 25px;
+    justify-content: space-between;
+}
+
+.booknow{
+    margin-right: 40px;
+    margin-left: 500px;
+    padding: 0px 60px ;
+    font-weight: bold;
+    background-color:rgb(7, 7, 105);
+    color:rgb(255, 187, 0);
+    border-radius: 15px;
+}
+
+.booknow:hover{
+    background-color:rgb(255, 187, 0);
+    color:rgb(7, 7, 105);
+    border-radius: 15px;
+}
+.available{
+    margin-right: 500px;
+    padding: 20px 40px;
+    font-weight: bold;
+    background-color:rgb(7, 7, 105);
+    color:rgb(255, 187, 0);
+    border-radius: 15px;
+}
+.available:hover{
+    background-color:rgb(255, 187, 0);
+    color:rgb(7, 7, 105);
+    border-radius: 15px;
+}
+.footer{
+  background-color: rgb(7, 7, 105);
+  color: white;
+  margin-top: 120px;
+}
+
+.footer-container{
+  display: flex;
+  justify-content: space-around;
+  padding: 60px 40px;
+  border-top: 5px solid rgb(255, 187, 0);
+}
+
+.footer-column{
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-column h3{
+  color: rgb(255, 187, 0);
+  margin-bottom: 15px;
+}
+
+.footer-column a{
+  color: white;
+  text-decoration: none;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.footer-column a:hover{
+  color: rgb(255, 187, 0);
+  transition: 0.3s;
+}
+
+.footer-bottom{
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  font-size: 14px;
+}
+@media (max-width: 900px){
+  nav{
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  ul.nav-link{
+    justify-content: center;
+    margin: 15px 0;
+    flex-wrap: wrap;
+  }
+
+  .logo{
+    font-size: 32px;
+    text-align: center;
+  }
+}
+
+ @media (max-width: 900px){
+  .first{
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .homeimage1{
+    width: 80%;
+    margin: 20px auto;
+  }
+}
+@media (max-width: 600px){
+  .booknow,
+  .available{
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .calltoaction{
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 800px){
+  .footer-container{
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+}

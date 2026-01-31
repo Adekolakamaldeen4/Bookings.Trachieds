@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .register-container{
+      max-width: 500px;
+      margin: 80px auto;
+      padding: 30px;
+      border: 2px solid rgb(7,7,105);
+      border-radius: 10px;
+      color: rgb(7,7,105);
+      border-width: 5px;
+    }
+
+    .register-container h1{
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .register-container label{
+      font-weight: bold;
+    }
+
+    .register-container input,
+    .register-container select{
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0 18px 0;
+    }
+    .register-login:hover{
+        color: rgb(255,187,0);
+    }
+
+    .register-btn{
+      width: 100%;
+      padding: 15px;
+      background-color: rgb(7,7,105);
+      color: rgb(255,187,0);
+      border: none;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .register-btn:hover{
+      background-color: rgb(255,187,0);
+      color: rgb(7,7,105);
+      transition: 0.3s;
+    }
+
+    .register-note{
+      text-align: center;
+      margin-top: 15px;
+      font-size: 14px;
+    }
+
+    .register-note a{
+      color: rgb(7,7,105);
+      font-weight: bold;
+      text-decoration: none;
+    }
+     #button2{
+      background-color: rgb(255,187,0);
+      color: rgb(7,7,105);}
+
+    @media (max-width:600px){
+      .register-container{
+        margin: 40px 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+<nav>
+ <h1 class="logo"><i>BOOKINGS.TRACHEIDS</i></h1>
+        <ul class="nav-link">
+            <li ><a href="index.html">Home</a></li>
+            <li><a  href="about.html">About</a></li>
+            <li><a href="services">Services</a></li>
+            <li><a  href="#">Contact</a></li>
+        </ul>
+        <a href="login.html" class="button1">Login</a>
+        <a href="register.html"class="button2" id="button2">Register</a>
+
+</nav>
+<main>
+  <div class="register-container">
+    <h1>Student Registration</h1>
+
+    <form>
+      <label>Full Name</label>
+      <input type="text" placeholder="Surname First" required>
+
+      <label>Matric Number</label>
+      <input type="text" placeholder="Eg. 22/30GB003" required>
+
+      <label>Email Address</label>
+      <input type="email" placeholder="Eg. muhammedademola222@gmail.com" required>
+
+      <label>Faculty</label>
+      <select name="Faculty" id="" required>
+        <option value=""> --Select Your Faculty--</option>
+        <option value="">Faculty Of Agriculture</option>
+        <option value="">Faculty Of Art</option>
+        <option value="">Faculty Of Basic Clinical Sciences</option>
+        <option value="">Faculty Of Basic Medical Sciences</option>
+        <option value="">Faculty Of Clinical Sciences</option>
+        <option value="">Faculty Of Communication and Information Sciences</option>
+        <option value="">Faculty Of Education</option>
+        <option value="">Faculty Of Engineering and Technology</option>
+        <option value="">Faculty Of Environmental Sciences</option>
+        <option value="">Faculty Of Law </option>
+        <option value="">Faculty Of Life Sciences</option>
+        <option value="">Faculty Of Management Sciences</option>
+        <option value="">Faculty Of Pharmaceutical Sciences</option>
+        <option value="">Faculty Of Physical Sciences</option>
+        <option value="">Faculty Of Social sciences</option>
+        <option value="">Faculty Of Veterinary Medicine</option>
+        
+        
+      </select>
+
+      <label>Password</label>
+      <input type="password" placeholder="Create password" required>
+
+      <label>Confirm Password</label>
+      <input type="password" placeholder="Confirm password" required>
+
+      <button type="submit" class="register-btn">Register</button>
+    </form>
+
+    <div class="register-note">
+      Already have an account?
+      <a href="login.html" class="register-login">Login</a>
+    </div>
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-column">
+      <h3>Support</h3>
+      <a href="#">FAQ</a>
+      <a href="#">Phone: +234 907 379 2537</a>
+      <a href="#">Email: support.tracheid@gmail.com</a>
+      <a href="#">Live Chat</a>
+    </div>
+
+    <div class="footer-column">
+      <h3>About</h3>
+      <a href="#">Services</a>
+      <a href="#">Products</a>
+      <a href="#">Values</a>
+    </div>
+
+    <div class="footer-column">
+      <h3>Social</h3>
+      <a href="#">Facebook</a>
+      <a href="#">X</a>
+      <a href="#">WhatsApp</a>
+      <a href="#">Telegram</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>
+      Bookings.tracheid is a subsidiary of Tracheid Hub.<br>
+      © 2026 Bookings.Tracheid. All rights reserved.
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>

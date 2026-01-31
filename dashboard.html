@@ -1,0 +1,74 @@
+</html> 
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .dashboard{
+      width:80%;
+      margin:50px auto;
+    }
+    table{
+      width:100%;
+      border-collapse:collapse;
+    }
+    th,td{
+      padding:12px;
+      border:1px solid rgb(7,7,105);
+      text-align:center;
+    }
+    th{
+      background:rgb(7,7,105);
+      color:white;
+    }
+    .pending{color:orange;font-weight:bold;}
+    .approved{color:green;font-weight:bold;}
+    .message{
+      color:rgb(7,7,105) ;
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <h1 class="logo"><i>BOOKINGS.TRACHEIDS</i></h1>
+  <a href="booking.html" class="button1">Book Hostel</a>
+   <button class="button1" onclick="logout()">Logout</button>
+</nav>
+
+
+<div class="dashboard">
+  <div class="message">
+  <h2>Welcome, <span id="welcomeName"></span></h2>
+  <p><strong>Matric Number:</strong> <span id="studentMatric"></span></p>
+  </div>
+  <br>
+
+  <h3>Your Reservations</h3>
+
+  <table>
+    <tr>
+      <th>Hostel</th>
+      <th>Room Type</th>
+      <th>Status</th>
+    </tr>
+    <tr>
+      <td>Tracheid Hall A</td>
+      <td>2-Man Room</td>
+      <td class="pending">Pending</td>
+    </tr>
+  </table>
+
+  <br>
+ 
+</div>
+
+<script src="script.js"></script>
+<script>
+  loadDashboard();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hostel booking</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .ballot-container{
+      max-width: 700px;
+      margin: 70px auto;
+      padding: 30px;
+      border: 2px solid rgb(7,7,105);
+      border-radius: 10px;
+      color: rgb(7,7,105);
+      border-width: 5px;
+    }
+
+    .ballot-container h1{
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .ballot-container label{
+      font-weight: bold;
+    }
+
+    .ballot-container select{
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0 20px 0;
+    }
+
+    .ballot-btn{
+      width: 100%;
+      padding: 15px;
+      background-color: rgb(7,7,105);
+      color: rgb(255,187,0);
+      border: none;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .ballot-btn:hover{
+      background-color: rgb(255,187,0);
+      color: rgb(7,7,105);
+      transition: 0.3s;
+    }
+
+    @media (max-width:600px){
+      .ballot-container{
+        margin: 40px 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+
+<nav>
+  <h1 class="logo"><i>BOOKINGS.TRACHEIDS</i></h1>
+  <ul class="nav-link">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="dashboard.html">Dashboard</a></li>
+    <li><a href="booking.html" class="active">Balloting</a></li>
+  </ul>
+  <a href="login.html" class="button1">Logout</a>
+</nav>
+<main>
+  <div class="ballot-container">
+    <h1>Hostel Balloting & Booking</h1>
+
+    <form>
+
+      <label> Hostel</label>
+      <select required>
+        <option value="">-- Select Hostel --</option>
+        
+        <option>Sky - Male Hostel</option>
+        <option>Arafims 1 - Male Hostel</option>
+        <option>Arafims 2 - Male Hostel</option>
+        <option>Lagos Boys - Male Hostel</option>
+        <option>Sanusi 1 - Male Hostel</option>
+        <option>Sanusi 2 - Male Hostel</option>
+        <option>Pyramid - Male Hostel</option>
+        <option>Academic - Male Hostel</option>
+        <option>Takleema - Male Hostel</option>
+        <option>Zapel - Male Hostel</option>
+        <option>Healthcare MCS - Male Hostel</option>
+        <option>Kikelomo - Male Hostel</option>
+        <option>Charis - Female Hostel</option>
+        <option>Robiat Abike - Female Hostel </option>
+        <option>Lagos Girls - Female Hostel</option>
+        <option>Queen - Female Hostel</option>
+        <option>Easy And Quiet - Female Hostel</option>
+        <option>Albanic - Female Hostel</option>
+        <option>Al-Mutawakil - Female Hostel</option>
+        <option>Atlantic Heights - Female Hostel</option>
+        <option>Bethany - Female Hostel</option>
+        <option>Gulf Pearl - Female Hostel</option>
+        <option>Hawa - Female Hostel</option>
+        <option>Ibidun - Female Hostel</option>
+        <option>Prime Rose - Female Hostel</option>
+        <option>Rubiks - Female Hostel</option>
+        <option>Trunil - Female Hostel</option>
+        <option>Abuja - Female Hostel</option>
+        <option>Zamfara - Female Hostel</option>
+        <option>Scientific Multipurpose Cooperative - Female Hostel</option>
+      </select>
+
+      <label>Hostel Type</label>
+      <select required>
+        <option value="">-- Select Hostel Type --</option>
+        <option>Male Block</option>
+        <option>Female Block</option>
+        <option>Mixed Block</option>
+      </select>
+      <label>Booking-Size</label>
+      <select required>
+        <option value="">--Select Booking Size--</option>
+        <option>Sigle Person</option>
+        <option>Two Person</option>
+        <option>Three Person</option>
+        <option>Four Person</option>
+        <option>Five Person</option>
+        <option>Six Person</option>
+      </select>
+      <label> Room Type</label>
+      <select required>
+        <option value="">-- Select Room Type --</option>
+        <option>Room-Of-1</option>
+        <option>Room-Of-2</option>
+        <option>Room-Of-4</option>
+        <option>Room-Of-6</option>
+        <option>Room-Of-8</option>
+        </select>
+      <label> Available Rooms</label>
+        <select required>
+          <option value="">-- Select From Available Rooms--</option>
+          <option>Room 4</option>
+          <option>Room 5 </option>
+          <option>Room 7</option>
+          <option>Room 13</option>
+          <option>Room 14</option>
+          <option>Room 18</option>
+          <option>Room 19</option>
+          <option>Room 23</option>
+          <option>Room 24</option>
+          <option>Room 25</option>
+          <option>Room 33</option>
+          <option>Room 35</option>
+          <option>Room 41</option>
+          <option>Room 46</option>
+          <option>Room 48</option>
+          <option>Room 50</option>
+          <option>Room 65</option>
+          <option>Room 66</option>
+          <option>Room 69</option>
+          
+        </select>
+
+      <label>Bed Space Number</label>
+      <select required>
+        <option value="">-- Select Bed Space --</option>
+        <option>Bed Space 1</option>
+        <option>Bed Space 2</option>
+        <option>Bed Space 3</option>
+        <option>Bed Space 4</option>
+        <option>Bed Space 5</option>
+        <option>Bed Space 6</option>
+        <option>Bed Space 7</option>
+        <option>Bed Space 8</option>
+      </select>
+
+      <label>Duration (Advance Payment)</label>
+      <select required>
+        <option value="">-- Select Duration --</option>
+        <option>1 Year</option>
+        <option>2 Years</option>
+        <option>3 Years</option>
+        <option>4 Years</option>
+      </select>
+
+      <a href="payment.html"><button  type="submit" class="ballot-btn">
+       Submit Ballot & Proceed to Payment
+      </button></a>
+    </form>
+  </div>
+</main>
+
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-column">
+      <h3>Support</h3>
+      <a href="#">FAQ</a>
+      <a href="#">Phone: +234 907 379 2537</a>
+      <a href="#">Email: support.tracheid@gmail.com</a>
+      <a href="#">Live Chat</a>
+    </div>
+
+    <div class="footer-column">
+      <h3>About</h3>
+      <a href="#">Services</a>
+      <a href="#">Products</a>
+      <a href="#">Values</a>
+    </div>
+
+    <div class="footer-column">
+      <h3>Social</h3>
+      <a href="#">Facebook</a>
+      <a href="#">X</a>
+      <a href="#">WhatsApp</a>
+      <a href="#">Telegram</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>
+      Bookings.tracheid is a subsidiary of Tracheid Hub.<br>
+      © 2026 Bookings.Tracheid. All rights reserved.
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
